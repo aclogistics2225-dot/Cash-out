@@ -1,0 +1,2 @@
+# Cash-out
+&lt;!DOCTYPE html> &lt;html lang="en"> &lt;head>   &lt;meta charset="UTF-8" />   &lt;title>Cash Out Slots&lt;/title>   &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"/>   &lt;link rel="stylesheet" href="style.css"/> &lt;/head> &lt;body>  &lt;header class="nav">   &lt;img src="logo.png" class="logo" alt="Cash Out Slots Logo"/>   &lt;h1>Cash Out Slots&lt;/h1> &lt;/heade
